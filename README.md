@@ -58,9 +58,11 @@ flowchart TD
 
 ```text
 ├── versions.tf                        # Provider pins (AzureRM >= 3.116)
-├── main.tf                            # Root orchestration calling all observability modules
+├── variables.tf                       # Map(object) inputs for all child modules
+├── main.tf                            # Parent orchestration calling child modules via for_each
 ├── outputs.tf                         # Log analytics & Grafana endpoints
 ├── modules/
+│   ├── resource_group/                # Resource group provisioning
 │   ├── log_analytics/                 # Centralized workspace & OMS solutions
 │   ├── action_groups/                 # Incident notification channels
 │   ├── metric_alerts/                 # Performance degradation monitors
