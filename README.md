@@ -5,7 +5,7 @@
 [![Grafana](https://img.shields.io/badge/Grafana-Managed%20Dashboards%20as%20Code-F46800?style=for-the-badge&logo=grafana)](https://grafana.com)
 [![Architecture Pattern](https://img.shields.io/badge/Pattern-for__each%20Declarative-success?style=for-the-badge)](https://developer.hashicorp.com)
 
-Production-grade **Observability as Code** on **Microsoft Azure** architected by **Gunjan Kumar Gaurav** (Senior Cloud & DevSecOps Consultant). Automates the entire telemetry lifecycle: Log Analytics, multi-tier Action Groups, Metric Alerts, Activity Log Security Audits, and Azure Managed Grafana Dashboards as Code.
+Production-grade **Observability as Code** on **Microsoft Azure** architected by **Gunjan Kumar Gaurav** (Cloud and DevOps Engineer). Automates the entire telemetry lifecycle: Log Analytics, multi-tier Action Groups, Metric Alerts, Activity Log Security Audits, and Azure Managed Grafana Dashboards as Code.
 
 ---
 
@@ -119,5 +119,5 @@ flowchart TD
 
 ## 👤 Author
 **Gunjan Kumar Gaurav**  
-*Senior Cloud & DevSecOps Consultant*  
+*Cloud and DevOps Engineer*  
 [LinkedIn Profile](https://linkedin.com/in/gunjan-gaurav) • [GitHub](https://github.com/gunjankumargaurav7350)
