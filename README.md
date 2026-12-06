@@ -75,19 +75,46 @@ flowchart TD
 
 ---
 
-## 🚀 Deployment Instructions
+## Step-by-Step Execution Guide
 
-```bash
-# 1. Initialize Terraform
-terraform init
+### Prerequisites
+- **Terraform** `>= 1.5.0`
+- **Azure CLI** (`az`)
 
-# 2. Plan execution
-terraform plan -out=tfplan
-
-# 3. Apply changes to Azure
-terraform apply tfplan
-```
-
+### Execution Steps
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/gunjankumargaurav7350/azure-observability-as-code.git
+   cd azure-observability-as-code
+   ```
+2. **Authenticate with Azure**
+   ```bash
+   az login
+   az account set --subscription "<SUBSCRIPTION_ID>"
+   ```
+3. **Customize Parent `for_each` map variables (optional)**
+   Inspect [variables.tf](./variables.tf) and override `resource_groups`, `log_analytics_workspaces`, `action_group_sets`, `activity_alert_sets`, or `grafana_instances` in a `terraform.tfvars` file.
+4. **Format, initialize, and validate Parent + Child modules**
+   ```bash
+   terraform fmt -check -recursive
+   terraform init -backend=false
+   terraform validate
+   ```
+5. **Plan and apply to Azure**
+   ```bash
+   terraform init
+   terraform plan -out=tfplan
+   terraform apply tfplan
+   ```
+6. **Inspect outputs & CI/CD**
+   ```bash
+   terraform output
+   ```
+   CI pipelines are configured in [.github/workflows/terraform-ci-cd.yml](./.github/workflows/terraform-ci-cd.yml) and [azure-pipelines.yml](./azure-pipelines.yml).
+7. **Destroy when finished**
+   ```bash
+   terraform destroy
+   ```
 ---
 
 ## 👤 Author
